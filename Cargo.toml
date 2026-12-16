@@ -1,0 +1,11 @@
+[package]
+name = "mapverdict"
+version = "0.1.0"
+edition = "2021"
+description = "Tiny GIS engine for AI agents: CSV to SVG map, distances, buffer, cluster, choropleth. Pure Rust, zero crates."
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+strip = true
+panic = "abort"
