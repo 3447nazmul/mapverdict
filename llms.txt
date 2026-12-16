@@ -1,0 +1,4 @@
+# mapverdict
+Tiny GIS engine for AI agents. Pure Rust, zero crates, 430 KB binary.
+CSV locations to SVG map with buffer/cluster/choropleth + JSON spatial
+report. Offline, MIT.
